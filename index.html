@@ -9,6 +9,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <style>
+    .agency-hero{background:linear-gradient(135deg,#14323a,#1f6f78);color:#fff;padding:56px 0;text-align:center}
+    .agency-hero h1{font-size:2.6rem;margin:0 0 10px;color:#fff}
+    .agency-hero .tag{font-size:1.2rem;margin:0 0 24px}
+    .agency-hero .btn{margin:4px}
+    .agency-hero .btn.ghost{background:transparent;border:2px solid #fff;color:#fff}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -38,6 +45,7 @@
               <li><a href="locations.html#wollae"><span class="notranslate">월내리</span> Wollae-ri</a></li>
             </ul>
           </li>
+          <li><a href="tours.html">Tours</a></li>
           <li><a href="documentaries.html">Documentaries</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -46,6 +54,15 @@
   </header>
 
   <main id="main">
+
+    <section class="agency-hero">
+      <div class="wrap">
+        <h1>TripMates.CO</h1>
+        <p class="tag">Discover Korea's hidden places, one friendly trip at a time.</p>
+        <a class="btn" href="tours.html">Book the 1-Day Hidden Busan Tour</a>
+        <a class="btn ghost" href="locations.html">Explore the locations</a>
+      </div>
+    </section>
 
     <section class="topvideo wrap">
       <!-- TEST: looping video. Plays silently, repeats forever. -->
@@ -56,15 +73,15 @@
       <div class="slider" id="slider" aria-roledescription="carousel" aria-label="Featured places">
         <div class="slide on s1" data-file="images/hero-1.jpg">
           <img src="images/hero-1.jpg" alt="" onerror="this.remove()">
-          <div class="cap"><h2><span class="notranslate">황산공원</span> Hwangsan Park</h2><p>Add a one-line description here.</p><a class="btn" href="locations.html#hwangsan">Explore this place</a></div>
+          <div class="cap"><h2><span class="notranslate">황산공원</span> Hwangsan Park</h2><p>Endless flower gardens and cycling paths beside the Nakdong River.</p><a class="btn" href="locations.html#hwangsan">Explore this place</a></div>
         </div>
         <div class="slide s2" data-file="images/hero-2.jpg">
           <img src="images/hero-2.jpg" alt="" onerror="this.remove()">
-          <div class="cap"><h2><span class="notranslate">화명생태공원</span> Hwamyeong Ecological Park</h2><p>Add a one-line description here.</p><a class="btn" href="locations.html#hwamyeong">Explore this place</a></div>
+          <div class="cap"><h2><span class="notranslate">화명생태공원</span> Hwamyeong Ecological Park</h2><p>Wetlands, trails and river views right inside Busan.</p><a class="btn" href="locations.html#hwamyeong">Explore this place</a></div>
         </div>
         <div class="slide s3" data-file="images/hero-3.jpg">
           <img src="images/hero-3.jpg" alt="" onerror="this.remove()">
-          <div class="cap"><h2><span class="notranslate">월내리</span> Wollae-ri</h2><p>Add a one-line description here.</p><a class="btn" href="locations.html#wollae">Explore this place</a></div>
+          <div class="cap"><h2><span class="notranslate">월내리</span> Wollae-ri</h2><p>An ocean-view café village with sunsets over the East Sea.</p><a class="btn" href="locations.html#wollae">Explore this place</a></div>
         </div>
         <div class="ctrl">
           <button data-dir="-1" aria-label="Previous slide">&lsaquo;</button>
@@ -77,9 +94,9 @@
       <aside class="news">
         <div class="head"><h2>Latest updates</h2></div>
         <ul>
-          <li><a href="#"><span>Sample update: write your news here</span><time>2026-12-01</time></a></li>
-          <li><a href="#"><span>Sample update: new documentary episode</span><time>2026-11-20</time></a></li>
-          <li><a href="#"><span>Sample update: new location added</span><time>2026-11-10</time></a></li>
+          <li><a href="tours.html"><span>New: 1-Day Hidden Busan Tour is now open for booking</span><time>2026-12-15</time></a></li>
+          <li><a href="documentaries.html"><span>New documentary episodes coming soon</span><time>2026-12-10</time></a></li>
+          <li><a href="locations.html"><span>Three locations now have full travel details</span><time>2026-12-01</time></a></li>
         </ul>
       </aside>
     </section>
@@ -96,19 +113,19 @@
         <article class="card">
           <div class="photo " data-file="images/hwangsan.jpg"><img src="images/hwangsan.jpg" alt="" onerror="this.remove()"></div>
           <h3><span class="notranslate">황산공원</span> Hwangsan Park</h3>
-          <p>Add a short description here.</p>
+          <p>Endless flower gardens and cycling paths beside the Nakdong River.</p>
           <a href="locations.html#hwangsan">Read more</a>
         </article>
         <article class="card">
           <div class="photo " data-file="images/hwamyeong.jpg"><img src="images/hwamyeong.jpg" alt="" onerror="this.remove()"></div>
           <h3><span class="notranslate">화명생태공원</span> Hwamyeong Ecological Park</h3>
-          <p>Add a short description here.</p>
+          <p>Wetlands, trails and river views right inside Busan.</p>
           <a href="locations.html#hwamyeong">Read more</a>
         </article>
         <article class="card">
           <div class="photo " data-file="images/wollae.jpg"><img src="images/wollae.jpg" alt="" onerror="this.remove()"></div>
           <h3><span class="notranslate">월내리</span> Wollae-ri</h3>
-          <p>Add a short description here.</p>
+          <p>An ocean-view café village with sunsets over the East Sea.</p>
           <a href="locations.html#wollae">Read more</a>
         </article>
       </div>
@@ -121,20 +138,20 @@
         <article class="video">
           <!-- To add a video: put the YouTube video ID in data-yt (the part after v= in the link) -->
           <div class="vframe" data-yt="" data-title="Episode 1"></div>
-          <h3>Episode 1: Title here</h3>
-          <p>Add a short description here.</p>
+          <h3>Episode 1: Hwangsan Park Through the Seasons</h3>
+          <p>New episode coming soon.</p>
         </article>
         <article class="video">
           <!-- To add a video: put the YouTube video ID in data-yt (the part after v= in the link) -->
           <div class="vframe" data-yt="" data-title="Episode 2"></div>
-          <h3>Episode 2: Title here</h3>
-          <p>Add a short description here.</p>
+          <h3>Episode 2: A Morning at Hwamyeong</h3>
+          <p>New episode coming soon.</p>
         </article>
         <article class="video">
           <!-- To add a video: put the YouTube video ID in data-yt (the part after v= in the link) -->
           <div class="vframe" data-yt="" data-title="Episode 3"></div>
-          <h3>Episode 3: Title here</h3>
-          <p>Add a short description here.</p>
+          <h3>Episode 3: Sunset at Wollae-ri</h3>
+          <p>New episode coming soon.</p>
         </article>
         </div>
       </div>
@@ -142,7 +159,7 @@
 
     <section class="cta wrap">
       <h2>Planning a trip?</h2>
-      <p>Use the chat button, or write to us for ideas.</p>
+      <p>Check our tour package, or write to us for ideas.</p>
       <a class="btn" href="contact.html">Contact us</a>
     </section>
   </main>
@@ -151,6 +168,7 @@
     <div class="wrap">
       <ul class="links">
         <li><a href="locations.html">Locations</a></li>
+        <li><a href="tours.html">Tours</a></li>
         <li><a href="documentaries.html">Documentaries</a></li>
         <li><a href="contact.html">Contact</a></li>
         <li><a href="#">Privacy policy</a></li>
